@@ -1,32 +1,82 @@
-# Hi, I'm Amirreza Farrokhi 👋
+<!-- Profile README for https://github.com/AmirrezaFarrokhi -->
 
-### Surveying Engineering Student | GIS & Remote Sensing | Geospatial Programming
+<h1 align="center">Amirreza Farrokhi</h1>
 
-I'm a Surveying Engineering student at the University of Yasuj, interested in geospatial technologies, spatial data analysis, remote sensing, and Python-based applications.
+<h3 align="center">Surveying Engineering Student · GIS · Remote Sensing · Geospatial Programming</h3>
 
-My goal is to combine surveying engineering knowledge with programming and geospatial technologies to develop practical solutions for real-world spatial problems.
+<p align="center">
+  <a href="https://www.linkedin.com/in/amirreza-farrokhi-875300457/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/AmirrezaFarrokhi">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-### 🔭 Areas of Interest
-- Geographic Information Systems (GIS)
-- Remote Sensing and Satellite Image Processing
-- Geospatial Data Analysis
-- GNSS and Geodesy
-- Photogrammetry and Image Processing
-- Python for Geospatial Applications
+---
 
-### 🛠️ Tools & Technologies
-- **Programming:** Python
-- **GIS:** ArcGIS Pro
-- **Scientific Computing:** NumPy, Matplotlib
-- **Image Processing:** OpenCV
-- **Geospatial Data:** Rasterio
+## About
 
-### 🚀 Current Focus
-- Working with Landsat satellite imagery.
-- Exploring geometric transformations and image registration.
-- Developing Python-based geospatial workflows.
-- Learning spatial analysis and environmental modeling.
+I'm a Surveying Engineering student at **Yasuj University** with an interest in Geomatics, Geographic Information Systems (GIS), Remote Sensing, and geospatial programming.
 
-### 🌐 Connect With Me
+I enjoy combining surveying principles, spatial data, and programming to understand real-world geographic and engineering problems. Through university coursework and practical exercises, I'm developing skills in geospatial analysis, satellite image processing, surveying workflows, and Python-based data processing.
+
+## Areas of Interest
+
+- Geographic Information Systems (GIS) and spatial analysis
+- Remote sensing and satellite imagery
+- GNSS and geodetic surveying
+- Photogrammetry and image processing
+- Topographic surveying and cartographic mapping
+- Python applications for geospatial workflows
+
+## Tools & Technologies
+
+**Programming and data processing**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+**GIS and geospatial tools**
+
+![ArcGIS Pro](https://img.shields.io/badge/ArcGIS_Pro-2C7FB8?style=flat-square)
+![Rasterio](https://img.shields.io/badge/Rasterio-3C7A57?style=flat-square)
+
+**Engineering and CAD**
+
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square)
+![Civil 3D](https://img.shields.io/badge/Autodesk_Civil_3D-0696D7?style=flat-square)
+
+## Academic Background
+
+**Surveying Engineering**  
+Yasuj University
+
+Areas covered through academic study and practical exercises include surveying, GIS, remote sensing, GNSS, geodesy, and photogrammetry.
+
+## Academic & Extracurricular Activities
+
+**GPS/GNSS Workshop Organizer**  
+Scientific Association of Surveying Engineering, Yasuj University
+
+Organized an 8-session educational workshop introducing GPS/GNSS technologies and their applications in surveying.
+
+## Current Learning Interests
+
+- Geospatial data processing with Python
+- Remote sensing and satellite image interpretation
+- Spatial analysis and thematic mapping
+- Practical applications of geomatics and surveying
+
+## Connect
+
 - **LinkedIn:** [Amirreza Farrokhi](https://www.linkedin.com/in/amirreza-farrokhi-875300457/)
 - **GitHub:** [@AmirrezaFarrokhi](https://github.com/AmirrezaFarrokhi)
+
+---
+
+<p align="center">
+  <i>Exploring the intersection of surveying engineering, geospatial science, and programming.</i>
+</p>
