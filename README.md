@@ -53,6 +53,10 @@ I enjoy combining surveying principles, spatial data, and programming to explore
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square)
 ![Civil 3D](https://img.shields.io/badge/Autodesk_Civil_3D-0696D7?style=flat-square)
 
+## Selected Project
+
+- **[Landsat Composite Tool](https://github.com/AmirrezaFarrokhi/landsat-composite-tool)** — Python CLI for generating true-color and false-color composites from aligned Landsat 8/9 bands, with CRS/grid validation, percentile stretching, RGBA GeoTIFF and PNG output, and automated tests.
+
 ## Academic Background
 
 **Surveying Engineering**  
