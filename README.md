@@ -1,4 +1,8 @@
-<!-- Profile README for https://github.com/AmirrezaFarrokhi -->
+<!-- Profile README for github.com/AmirrezaFarrokhi -->
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AmirrezaFarrokhi/AmirrezaFarrokhi/main/assets/geospatial-banner.svg" alt="Amirreza Farrokhi — Geomatics, GIS and Remote Sensing" width="100%" />
+</p>
 
 <h1 align="center">Amirreza Farrokhi</h1>
 
@@ -6,10 +10,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amirreza-farrokhi-875300457/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://github.com/AmirrezaFarrokhi">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
 </p>
 
@@ -17,9 +21,9 @@
 
 ## About
 
-I'm a Surveying Engineering student at **Yasuj University** with an interest in Geomatics, Geographic Information Systems (GIS), Remote Sensing, and geospatial programming.
+I'm a Surveying Engineering student at **Yasuj University**, interested in Geomatics, Geographic Information Systems (GIS), Remote Sensing, and geospatial programming.
 
-I enjoy combining surveying principles, spatial data, and programming to understand real-world geographic and engineering problems. Through university coursework and practical exercises, I'm developing skills in geospatial analysis, satellite image processing, surveying workflows, and Python-based data processing.
+I enjoy combining surveying principles, spatial data, and programming to explore geographic and engineering problems. Through university coursework and practical exercises, I'm developing skills in geospatial analysis, satellite image processing, surveying workflows, and Python-based data processing.
 
 ## Areas of Interest
 
@@ -54,7 +58,7 @@ I enjoy combining surveying principles, spatial data, and programming to underst
 **Surveying Engineering**  
 Yasuj University
 
-Areas covered through academic study and practical exercises include surveying, GIS, remote sensing, GNSS, geodesy, and photogrammetry.
+Academic study and practical exercises include surveying, GIS, remote sensing, GNSS, geodesy, and photogrammetry.
 
 ## Academic & Extracurricular Activities
 
