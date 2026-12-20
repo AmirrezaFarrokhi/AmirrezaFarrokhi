@@ -50,11 +50,12 @@ I enjoy combining surveying principles, spatial data, and programming to explore
 
 **Engineering and CAD**
 
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white)
 ![Civil 3D](https://img.shields.io/badge/Autodesk_Civil_3D-0696D7?style=flat-square)
 
-## Selected Project
+## Selected Projects
 
+- **[Sanandaj GIS Mapping](https://github.com/AmirrezaFarrokhi/sanandaj-gis-mapping)** — ArcGIS Pro mapping exercise for reference points, road segments and recreational green spaces in Sanandaj, Iran. Includes projected spatial measurements, a Middle–North connecting line, polygon area/perimeter calculations, and a cartographic layout. The repository README documents the workflow, CRS and measured results.
 - **[Landsat Composite Tool](https://github.com/AmirrezaFarrokhi/landsat-composite-tool)** — Python CLI for generating true-color and false-color composites from aligned Landsat 8/9 bands, with CRS/grid validation, percentile stretching, RGBA GeoTIFF and PNG output, and automated tests.
 
 ## Academic Background
